@@ -16,4 +16,4 @@
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](sales-dashboard.JPG)
+![Sales Performance Dashboard](sales-performance-dashboard.JPG)
